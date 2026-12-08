@@ -1,0 +1,13 @@
+{
+  "name": "mbao-manager",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "src/main.js",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node server.js",
+    "setup:appwrite": "node scripts/setup-appwrite.js",
+    "test": "node --test test/api.test.js"
+  },
+  "dependencies": { "node-appwrite": "^33.0.0" }
+}
